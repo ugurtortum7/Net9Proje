@@ -1,0 +1,6 @@
+@Net9Proje.API_HostAddress = http://localhost:5203
+
+GET {{Net9Proje.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

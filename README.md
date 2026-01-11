@@ -21,7 +21,7 @@ Projeyi kendi bilgisayarınızda çalıştırmak için aşağıdaki adımları t
 
 #### 1️⃣ Projeyi Klonlayın
 ```bash
-git clone [GITHUB_REPO_URL]
+git clone https://github.com/ugurtortum7/Net9Proje.git
 cd Net9Proje
 ```
 
